@@ -1,0 +1,21 @@
+{
+    "name": "janwalenda/spectra",
+    "description": "A PHP 7.4+ library for color conversion between HEX, RGB(A), HSL(A) and the perceptually uniform OKLCH color space.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Janwalenda\\Spectra\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Jan Walenda",
+            "email": "kontakt@janwalenda.de"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require-dev": {
+        "phpunit/phpunit": "^12.4"
+    }
+}
